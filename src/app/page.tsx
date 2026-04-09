@@ -363,7 +363,7 @@ function About() {
           </p>
 
           <p className="mt-4 font-body text-lg leading-relaxed text-[#2d2d2d]/80">
-            Currently based in [city], traveling worldwide.
+            Currently based in Spain.
           </p>
 
           <div className="mt-6 grid gap-4">
